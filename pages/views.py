@@ -1,6 +1,6 @@
 from django.shortcuts import render 
-from django.http import HttpResponse
+from django.views.generic import TemplateView 
 # Create your views here.
 
-def homePageView(request): # new 
-    return HttpResponse('Hello World!') # new 
+class homePageView(TemplateView): 
+    template_name = 'pages/home.html'

@@ -3,5 +3,5 @@ from .views import homePageView
   
   
 urlpatterns = [ 
-     path("", homePageView, name='home') 
+     path("", homePageView.as_view(), name='home') 
 ] 
